@@ -18,13 +18,8 @@ public:
             int val1 = (l1 != nullptr) ? l1->val : 0;
             int val2 = (l2 != nullptr) ? l2->val : 0;
             int val = val1 + val2 + c;
-            if (val >= 10) {
-                c = 1;
-                val %= 10;
-            } else {
-                c = 0;
-            }
-            curr->next = new ListNode(val);
+            c = (val>=10)?1 :0 ;
+            curr->next = new ListNode(val%10);
             curr = curr->next;
             if (l1)
                 l1 = l1->next;
