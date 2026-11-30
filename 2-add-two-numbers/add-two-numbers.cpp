@@ -21,10 +21,8 @@ public:
             c = (val>=10)?1 :0 ;
             curr->next = new ListNode(val%10);
             curr = curr->next;
-            if (l1)
-                l1 = l1->next;
-            if (l2)
-                l2 = l2->next;
+            l1 = l1?l1->next :l1;
+            l2 =l2? l2->next :l2;
         }
 
         return res->next;
