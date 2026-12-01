@@ -8,7 +8,7 @@ public:
             sort(b.begin(),b.end());
             fr[b].push_back(a) ;
         }
-        for(auto p  : fr) {
+        for(auto & p  : fr) {
             res.push_back(p.second);
         }
         return res;
