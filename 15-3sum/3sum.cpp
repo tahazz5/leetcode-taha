@@ -10,10 +10,9 @@ public:
             int l = i + 1, r = n - 1;
             while (l < r) {
                 int target{nums[i] + nums[l] + nums[r]};
-                vector<int> tar{nums[l], nums[i], nums[r]};
 
                 if (target == 0) {
-                    res.push_back(tar);
+                    res.push_back({nums[l], nums[i], nums[r]});
                     l++;
                     r--;
                     while (l < r && nums[l] == nums[l - 1])
