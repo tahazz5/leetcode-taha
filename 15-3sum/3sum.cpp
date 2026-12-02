@@ -2,7 +2,9 @@ class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
         vector<vector<int>> res;
+        
         int n = nums.size();
+        res.reserve(n);
         sort(nums.begin(), nums.end());
         for (int i = 0; i < n; i++) {
             if (i > 0 && nums[i] == nums[i - 1])
