@@ -15,11 +15,10 @@ public:
                 int k = m[val] ;
                 m[rep] = k ;
                 m.erase(val);
+                nums[k] = rep ;
             }
         }
-        for(auto [k , val] : m) {
-            res[val] = k ;
-        }
-        return res;
+    
+        return nums;
     }
 };
