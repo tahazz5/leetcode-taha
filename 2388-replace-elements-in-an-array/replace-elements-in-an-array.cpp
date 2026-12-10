@@ -4,7 +4,6 @@ public:
         unordered_map<int, int> m;
       
         int n = nums.size();
-        vector<int> res(n);
         for (int i = 0; i < nums.size(); i++) {
             m[nums[i]] = i ;
         }
