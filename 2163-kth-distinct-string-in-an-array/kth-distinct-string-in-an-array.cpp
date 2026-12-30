@@ -9,8 +9,9 @@ public:
         for(const auto & a : arr){
             if(d[a]==1){
                i++;
-               if(i == k ) return a ;
+              
             }
+            if(i == k ) return a ;
         }
         return "" ;
     }
