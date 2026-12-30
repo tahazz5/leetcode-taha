@@ -6,7 +6,7 @@ public:
             d[a]++;
         }
         int i =0 ;
-        for(const auto & a : arr){
+        for(const auto  a : arr){
             if(d[a]==1){
                i++;
               
